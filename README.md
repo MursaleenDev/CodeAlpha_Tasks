@@ -18,3 +18,4 @@ Each folder includes source code, assets, and documentation.
 2. Open the project folder
 3. Run `index.html` in browser
 
+Updated on December 2026
